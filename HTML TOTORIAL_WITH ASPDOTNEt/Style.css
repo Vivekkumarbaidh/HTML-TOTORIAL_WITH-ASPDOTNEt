@@ -1,0 +1,43 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #222;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+    .sidebar h2 {
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .sidebar a,
+    .menuBtn {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        color: white;
+        text-decoration: none;
+        border: none;
+        background: none;
+        text-align: left;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+        .sidebar a:hover,
+        .menuBtn:hover {
+            background: #444;
+        }
+
+.content {
+    margin-left: 260px;
+    padding: 20px;
+}
